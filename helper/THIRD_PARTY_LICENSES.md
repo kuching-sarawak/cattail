@@ -22,7 +22,7 @@ Targets: windows/amd64, linux/amd64, darwin/arm64. Modules (42):
 - `github.com/hdevalence/ed25519consensus` v0.2.0
 - `github.com/huin/goupnp` v1.3.0
 - `github.com/jsimonetti/rtnetlink` v1.4.2
-- `github.com/klauspost/compress` v1.20.0
+- `github.com/klauspost/compress` v1.20.2
 - `github.com/mdlayher/netlink` v1.11.2
 - `github.com/mdlayher/socket` v0.7.0
 - `github.com/mitchellh/go-ps` v1.0.0
@@ -33,23 +33,23 @@ Targets: windows/amd64, linux/amd64, darwin/arm64. Modules (42):
 - `github.com/tailscale/hujson` v0.0.0-20260727124030-b80ff77dac4f
 - `github.com/tailscale/peercred` v0.0.0-20250107143737-35a0c7bd7edc
 - `github.com/tailscale/web-client-prebuilt` v0.0.0-20260917222731-e0ed2d0d0fea
-- `github.com/tailscale/wireguard-go` v0.0.0-20261106233718-9e0ab45c16ca
+- `github.com/tailscale/wireguard-go` v0.0.0-20261121000637-a8c4fbf26d6c
 - `github.com/x448/float16` v0.8.4
 - `go4.org/mem` v0.0.0-20240501181205-ae6ca9944745
 - `go4.org/netipx` v0.0.0-20260823151212-3075585bcbeb
-- `golang.org/x/crypto` v0.58.0
+- `golang.org/x/crypto` v0.59.0
 - `golang.org/x/exp` v0.0.0-20260908205506-85c1c2202aba
-- `golang.org/x/net` v0.60.0
+- `golang.org/x/net` v0.62.0
 - `golang.org/x/oauth2` v0.37.0
-- `golang.org/x/sync` v0.24.0
-- `golang.org/x/sys` v0.49.0
-- `golang.org/x/term` v0.47.0
-- `golang.org/x/text` v0.43.0
+- `golang.org/x/sync` v0.25.0
+- `golang.org/x/sys` v0.50.0
+- `golang.org/x/term` v0.48.0
+- `golang.org/x/text` v0.44.0
 - `golang.org/x/time` v0.16.0
 - `golang.zx2c4.com/wintun` v0.0.0-20230126152724-0fa3db229ce2
 - `golang.zx2c4.com/wireguard/windows` v1.0.1
-- `gvisor.dev/gvisor` v0.0.0-20260915211658-a6f909f08a72
-- `tailscale.com` v1.104.7
+- `gvisor.dev/gvisor` v0.0.0-20261117040555-0303b2605d5e
+- `tailscale.com` v1.106.3
 
 ## Go runtime and standard library
 
@@ -854,7 +854,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
-### github.com/klauspost/compress v1.20.0: LICENSE
+### github.com/klauspost/compress v1.20.2: LICENSE
 
 ```text
 Copyright (c) 2012 The Go Authors. All rights reserved.
@@ -1782,7 +1782,7 @@ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### github.com/tailscale/wireguard-go v0.0.0-20261106233718-9e0ab45c16ca: LICENSE
+### github.com/tailscale/wireguard-go v0.0.0-20261121000637-a8c4fbf26d6c: LICENSE
 
 ```text
 Permission is hereby granted, free of charge, to any person obtaining a copy of
@@ -2070,7 +2070,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### golang.org/x/crypto v0.58.0: LICENSE
+### golang.org/x/crypto v0.59.0: LICENSE
 
 ```text
 Copyright 2009 The Go Authors.
@@ -2134,7 +2134,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### golang.org/x/net v0.60.0: LICENSE
+### golang.org/x/net v0.62.0: LICENSE
 
 ```text
 Copyright 2009 The Go Authors.
@@ -2198,7 +2198,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### golang.org/x/sync v0.24.0: LICENSE
+### golang.org/x/sync v0.25.0: LICENSE
 
 ```text
 Copyright 2009 The Go Authors.
@@ -2230,7 +2230,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### golang.org/x/sys v0.49.0: LICENSE
+### golang.org/x/sys v0.50.0: LICENSE
 
 ```text
 Copyright 2009 The Go Authors.
@@ -2262,7 +2262,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### golang.org/x/term v0.47.0: LICENSE
+### golang.org/x/term v0.48.0: LICENSE
 
 ```text
 Copyright 2009 The Go Authors.
@@ -2294,7 +2294,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### golang.org/x/text v0.43.0: LICENSE
+### golang.org/x/text v0.44.0: LICENSE
 
 ```text
 Copyright 2009 The Go Authors.
@@ -2404,7 +2404,7 @@ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ```
 
-### gvisor.dev/gvisor v0.0.0-20260915211658-a6f909f08a72: LICENSE
+### gvisor.dev/gvisor v0.0.0-20261117040555-0303b2605d5e: LICENSE
 
 ```text
 
@@ -2663,7 +2663,7 @@ Some files carry the "BSD" license, noted at the top of each file:
    POSSIBILITY OF SUCH DAMAGE.
 ```
 
-### tailscale.com v1.104.7: LICENSE
+### tailscale.com v1.106.3: LICENSE
 
 ```text
 BSD 3-Clause License
